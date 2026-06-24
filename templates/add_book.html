@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Add Book</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/add-book-page">Add Book</a> <a href="/book-list-page">Book List</a> <a href="/add-customer-page">Add Customer</a> <a href="/place-order-page">Place Order</a> <a href="/orders-page">Orders Dashboard</a>
+    </nav>
+    <div class="container">
+        <h2>Add New Book</h2>
+        <form id="bookForm">
+            <label>Book Name</label><input type="text" name="Book_Name" required>
+            <label>Author Name</label><input type="text" name="Author_Name" required>
+            <label>Price ($)</label><input type="number" step="0.01" name="Price" required>
+            <label>Stock Quantity</label><input type="number" name="Stock" required>
+            <button type="submit" class="btn-submit">Save Book</button>
+        </form>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>

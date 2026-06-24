@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Book Inventory</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/add-book-page">Add Book</a> <a href="/book-list-page">Book List</a> <a href="/add-customer-page">Add Customer</a> <a href="/place-order-page">Place Order</a> <a href="/orders-page">Orders Dashboard</a>
+    </nav>
+    <div class="container">
+        <h2>Book Inventory Dashboard</h2>
+        <div class="search-container">
+            <input type="number" id="searchId" placeholder="Search Book by ID...">
+            <button class="btn-update" onclick="searchBook()">Search</button>
+            <button class="btn-update" style="background:#7f8c8d" onclick="loadBooks()">Reset</button>
+        </div>
+        <table>
+            <thead>
+                <tr><th>ID</th><th>Title</th><th>Author</th><th>Price</th><th>Stock</th><th>Actions</th></tr>
+            </thead>
+            <tbody id="booksTableBody"></tbody>
+        </table>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Orders Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/add-book-page">Add Book</a> <a href="/book-list-page">Book List</a> <a href="/add-customer-page">Add Customer</a> <a href="/place-order-page">Place Order</a> <a href="/orders-page">Orders Dashboard</a>
+    </nav>
+    <div class="container">
+        <h2>Orders Log (SQL JOIN Query Summary)</h2>
+        <table>
+            <thead>
+                <tr><th>Order ID</th><th>Customer Name</th><th>Book Title</th><th>Quantity</th><th>Total Cost</th></tr>
+            </thead>
+            <tbody id="ordersTableBody"></tbody>
+        </table>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>

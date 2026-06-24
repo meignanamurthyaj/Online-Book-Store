@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Place Order</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/add-book-page">Add Book</a> <a href="/book-list-page">Book List</a> <a href="/add-customer-page">Add Customer</a> <a href="/place-order-page">Place Order</a> <a href="/orders-page">Orders Dashboard</a>
+    </nav>
+    <div class="container">
+        <h2>Place Customer Order</h2>
+        <form id="orderForm">
+            <label>Customer ID</label><input type="number" name="Customer_ID" required>
+            <label>Book ID</label><input type="number" name="Book_ID" required>
+            <label>Quantity</label><input type="number" name="Quantity" min="1" value="1" required>
+            <button type="submit" class="btn-submit" style="background: #e67e22;">Submit Purchase Order</button>
+        </form>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>
