@@ -3,7 +3,7 @@ from sqlalchemy.orm import sessionmaker, declarative_base
 import mysql.connector
 
 # URL (Update password if needed)
-URL = "mysql+pymysql://root:Meignanam%401992@localhost/book_store_db"
+URL = "mysql+pymysql://root:Meignanam@localhost/book_store_db"
 
 # CREATE ENGINE
 engine = create_engine(URL)
